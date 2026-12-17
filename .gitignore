@@ -1,0 +1,10 @@
+data/*
+!data/README.md
+*.csv
+*.xlsx
+*.svg
+.ipynb_checkpoints/
+.venv/
+.env*
+__pycache__/
+*.zip
