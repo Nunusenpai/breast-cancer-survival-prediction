@@ -70,6 +70,6 @@ Open the notebooks in order using the environment above. Each kernel should star
 
 ## Provenance and privacy
 
-Private review copy. The notebooks retain teaching-material acknowledgements. Paths and plot sizing were adapted, the redundant L2 parameter was omitted, and the individual case demonstration and full cleaned data export were removed. Code cells were tested sequentially with the supplied dataset, with interactive display suppressed. Results may vary by library version.
+The dataset has been excluded from this repository to protect individual-level health information. Notebook outputs have been cleared to prevent unintended disclosure of patient records.
 
-Clear notebook outputs before committing any rerun. Output cells may expose individual records. Check university sharing rules and rights to teaching materials before making this repository public.
+This project was developed for academic purposes as part of the Machine Learning and Data Mining module at the University of Westminster.
